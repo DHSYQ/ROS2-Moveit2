@@ -1,0 +1,2 @@
+Invoking command in '/home/syq/Desktop/RM/build/my_cpp_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/syq/Desktop/RM/src/my_cpp_node -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/syq/Desktop/RM/install/my_cpp_node
+Invoked command in '/home/syq/Desktop/RM/build/my_cpp_node' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/syq/Desktop/RM/src/my_cpp_node -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/syq/Desktop/RM/install/my_cpp_node

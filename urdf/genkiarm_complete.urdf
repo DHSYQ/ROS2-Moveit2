@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="so_arm100_simplified_core">
+
+  <!-- ================================================================ -->
+  <!-- Base Link: 固定底座                                               -->
+  <!-- ================================================================ -->
+  <link name="Base">
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/AAA.stl" />
+      </geometry>
+      <material name="gray">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../meshes/AAA.stl" />
+      </geometry>
+    </collision>
+    <!-- 缺失1: 惯性参数 -->
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.5"/>
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001"/>
+    </inertial>
+  </link>
+
+  <!-- ================================================================ -->
+  <!-- yao: 腰部旋转连杆                                                -->
+  <!-- ================================================================ -->
+  <link name="yao">
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/BBB.stl" />
+      </geometry>
+      <material name="dark_gray">
+        <color rgba="0.3 0.3 0.3 1"/>
+      </material>
+    </visual>
+    <!-- 缺失2: 碰撞几何 -->
+    <collision>
+      <geometry>
+        <mesh filename="../meshes/BBB.stl" />
+      </geometry>
+    </collision>
+    <!-- 缺失1: 惯性参数 -->
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.2"/>
+      <inertia ixx="0.0005" ixy="0" ixz="0" iyy="0.0005" iyz="0" izz="0.0005"/>
+    </inertial>
+  </link>
+
+  <!-- ================================================================ -->
+  <!-- jian1: 肩部连杆1                                                 -->
+  <!-- ================================================================ -->
+  <link name="jian1">
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/CCC.stl" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0.2 0.4 0.8 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../meshes/CCC.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.06" rpy="0 0 0"/>
+      <mass value="0.3"/>
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.0005"/>
+    </inertial>
+  </link>
+
+  <!-- ================================================================ -->
+  <!-- jian2: 肩部连杆2                                                 -->
+  <!-- ================================================================ -->
+  <link name="jian2">
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/CCC2.stl" />
+      </geometry>
+      <material name="light_blue">
+        <color rgba="0.3 0.5 0.9 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../meshes/CCC2.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.06" rpy="0 0 0"/>
+      <mass value="0.3"/>
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.0005"/>
+    </inertial>
+  </link>
+
+  <!-- ================================================================ -->
+  <!-- wan: 腕部连杆1                                                   -->
+  <!-- ================================================================ -->
+  <link name="wan">
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/DDD.stl" />
+      </geometry>
+      <material name="orange">
+        <color rgba="0.9 0.5 0.2 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../meshes/DDD.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0.03" rpy="0 0 0"/>
+      <mass value="0.15"/>
+      <inertia ixx="0.0003" ixy="0" ixz="0" iyy="0.0003" iyz="0" izz="0.0002"/>
+    </inertial>
+  </link>
+
+  <!-- ================================================================ -->
+  <!-- wan2: 腕部连杆2                                                  -->
+  <!-- ================================================================ -->
+  <link name="wan2">
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/EEE.stl" />
+      </geometry>
+      <material name="yellow">
+        <color rgba="0.9 0.8 0.2 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../meshes/EEE.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.1"/>
+      <inertia ixx="0.0002" ixy="0" ixz="0" iyy="0.0002" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <!-- ================================================================ -->
+  <!-- zhua: 末端抓手                                                    -->
+  <!-- ================================================================ -->
+  <link name="zhua">
+    <visual>
+      <geometry>
+        <mesh filename="../meshes/FFF.stl" />
+      </geometry>
+      <material name="red">
+        <color rgba="0.9 0.2 0.2 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../meshes/FFF.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.08"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <!-- ================================================================ -->
+  <!-- 关节定义 (保持不变)                                               -->
+  <!-- ================================================================ -->
+
+  <joint name="Rotation" type="revolute">
+    <parent link="Base"/>
+    <child link="yao"/>
+    <origin xyz="-0.013 0 0.0265" rpy="0 -1.57 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-1.57" upper="1.57" effort="35" velocity="1"/>
+  </joint>
+
+  <joint name="Rotation2" type="revolute">
+    <parent link="yao"/>
+    <child link="jian1"/>
+    <origin xyz="0.081 0 0.0" rpy="0 1.57 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.57" upper="1.57" effort="35" velocity="1"/>
+  </joint>
+
+  <joint name="Rotation3" type="revolute">
+    <parent link="jian1"/>
+    <child link="jian2"/>
+    <origin xyz="0 0 0.118" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.57" upper="1.57" effort="35" velocity="1"/>
+  </joint>
+
+  <joint name="Rotation4" type="revolute">
+    <parent link="jian2"/>
+    <child link="wan"/>
+    <origin xyz="0 0 0.118" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-1.57" upper="1.57" effort="35" velocity="1"/>
+  </joint>
+
+  <joint name="Rotation5" type="revolute">
+    <parent link="wan"/>
+    <child link="wan2"/>
+    <origin xyz="0 0 0.0635" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.57" upper="1.57" effort="35" velocity="1"/>
+  </joint>
+
+  <joint name="Rotation6" type="revolute">
+    <parent link="wan2"/>
+    <child link="zhua"/>
+    <origin xyz="0 -0.0132 0.021" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.57" effort="35" velocity="1"/>
+  </joint>
+
+</robot>

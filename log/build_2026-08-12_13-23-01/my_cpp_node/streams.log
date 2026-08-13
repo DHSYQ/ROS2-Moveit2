@@ -1,0 +1,48 @@
+[0.018s] Invoking command in '/home/syq/Desktop/RM/build/my_cpp_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/syq/Desktop/RM/src/my_cpp_node -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/syq/Desktop/RM/install/my_cpp_node
+[0.038s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.462s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.691s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.707s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.729s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.761s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.889s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.891s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.225s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.513s] -- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.538s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.705s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.705s] -- Configured cppcheck include dirs: 
+[1.705s] -- Configured cppcheck exclude dirs and/or files: 
+[1.707s] -- Added test 'lint_cmake' to check CMake code style
+[1.708s] -- Added test 'uncrustify' to check C / C++ code style
+[1.708s] -- Configured uncrustify additional arguments: 
+[1.709s] -- Added test 'xmllint' to check XML markup files
+[1.711s] -- Configuring done (1.7s)
+[1.733s] -- Generating done (0.0s)
+[1.741s] -- Build files have been written to: /home/syq/Desktop/RM/build/my_cpp_node
+[1.754s] Invoked command in '/home/syq/Desktop/RM/build/my_cpp_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/syq/Desktop/RM/src/my_cpp_node -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/syq/Desktop/RM/install/my_cpp_node
+[1.757s] Invoking command in '/home/syq/Desktop/RM/build/my_cpp_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/syq/Desktop/RM/build/my_cpp_node -- -j8 -l8
+[1.824s] [ 50%] [32mBuilding CXX object CMakeFiles/my_node.dir/src/my_node.cpp.o[0m
+[10.988s] [100%] [32m[1mLinking CXX executable my_node[0m
+[11.398s] [100%] Built target my_node
+[11.416s] Invoked command in '/home/syq/Desktop/RM/build/my_cpp_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/syq/Desktop/RM/build/my_cpp_node -- -j8 -l8
+[11.432s] Invoking command in '/home/syq/Desktop/RM/build/my_cpp_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/syq/Desktop/RM/build/my_cpp_node
+[11.445s] -- Install configuration: ""
+[11.445s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/lib/my_cpp_node/my_node
+[11.447s] -- Set non-toolchain portion of runtime path of "/home/syq/Desktop/RM/install/my_cpp_node/lib/my_cpp_node/my_node" to ""
+[11.448s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/ament_index/resource_index/package_run_dependencies/my_cpp_node
+[11.449s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/ament_index/resource_index/parent_prefix_path/my_cpp_node
+[11.449s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/environment/ament_prefix_path.sh
+[11.450s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/environment/ament_prefix_path.dsv
+[11.451s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/environment/path.sh
+[11.451s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/environment/path.dsv
+[11.451s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/local_setup.bash
+[11.452s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/local_setup.sh
+[11.452s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/local_setup.zsh
+[11.452s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/local_setup.dsv
+[11.453s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/package.dsv
+[11.453s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/ament_index/resource_index/packages/my_cpp_node
+[11.454s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/cmake/my_cpp_nodeConfig.cmake
+[11.454s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/cmake/my_cpp_nodeConfig-version.cmake
+[11.454s] -- Installing: /home/syq/Desktop/RM/install/my_cpp_node/share/my_cpp_node/package.xml
+[11.456s] Invoked command in '/home/syq/Desktop/RM/build/my_cpp_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/syq/Desktop/RM/build/my_cpp_node

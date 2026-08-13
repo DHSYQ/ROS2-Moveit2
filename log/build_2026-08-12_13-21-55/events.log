@@ -1,0 +1,105 @@
+[0.000000] (-) TimerEvent: {}
+[0.000529] (my_cpp_node) JobQueued: {'identifier': 'my_cpp_node', 'dependencies': OrderedDict()}
+[0.001043] (my_cpp_node) JobStarted: {'identifier': 'my_cpp_node'}
+[0.020363] (my_cpp_node) JobProgress: {'identifier': 'my_cpp_node', 'progress': 'cmake'}
+[0.025347] (my_cpp_node) Command: {'cmd': ['/usr/bin/cmake', '/home/syq/Desktop/RM/src/my_cpp_node', '-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DCMAKE_INSTALL_PREFIX=/home/syq/Desktop/RM/install/my_cpp_node'], 'cwd': '/home/syq/Desktop/RM/build/my_cpp_node', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'ARCH': 'x86_64', 'IS_WSL_ENVIRONMENT': 'true', 'USER': 'syq', 'DISTRO_COMMIT': '09a1e8c65bb697be0fb452a0891257f2b2f58c5f', 'GIT_ASKPASS': '/home/syq/.trae-cn-server/bin/stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f-debian10/extensions/git/dist/askpass.sh', 'SERVER_LISTEN_FLAG': '--port=0', 'MANAGER_LOGS_DIR': '/home/syq/.trae-cn-server/manager-logs/resolve-1786511543086_658070', 'SCRIPT_ID': 'daa5ec6267b98c7f117129fb', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/syq/.trae-cn-server/bin/stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f-debian10/bin/helpers/browser.sh', 'SERVER_CONNECTION_TOKEN': 'V0LXG246wB0KmigiLIhVx4uldaAeRXSh', 'HOME': '/home/syq', 'OLDPWD': '/home/syq/Desktop/RM/src', 'TERM_PROGRAM_VERSION': '1.107.1', 'SERVER_APP_NAME': 'Trae CN', 'SERVER_BINARY': '/home/syq/.trae-cn-server/bin/stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f-debian10/node', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-eb3e1883-c652-474a-8ec3-885389feb38d.sock', 'OS_RELEASE_ID': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'TRAE_RESOLVE_TYPE': 'wsl', 'VSCODE_GIT_ASKPASS_MAIN': '/home/syq/.trae-cn-server/bin/stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f-debian10/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/syq/.trae-cn-server/bin/stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f-debian10/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'SERVER_DIR': '/home/syq/.trae-cn-server/bin/stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'WSL_DISTRO_NAME': 'ubuntu-24.04', 'TRAE_JWT_TOKEN_PATH': '/home/syq/.trae-cn/trae-jwt-token', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'syq', 'MANAGER_DATA_DIR': '/home/syq/.trae-cn-server', 'NAME': 'DESKTOP-TIO79QV', 'WSL_INTEROP': '/run/WSL/33022_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TRAE_REMOTE_SKIP_REMOTE_CHECK': 'true', 'TERM': 'xterm-256color', 'DISTRO_VERSION': '1.107.1', 'EXTRACT_RETRY_COUNT': '0', 'AHA_RUNTIME_DIR': '/home/syq/.trae-cn-server/socks/33023/09a1e8c', 'vscode_base_dir': '/home/syq/.trae-cn-server', 'PATH': '/home/syq/.trae-cn-server/bin/stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f-debian10/bin/remote-cli:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/SYQ/.trae-cn/tools/trae-gopls/current:/mnt/c/Users/SYQ/.trae-cn/sdks/workspaces/120899c8/versions/node/current:/mnt/c/Users/SYQ/.trae-cn/sdks/versions/node/current:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/MY_ALL_DADA/Banbdzip/Bandizip/:/mnt/c/MY_ALL_DADA/Code/MinGW/x86_64-8.1.0-release-posix-seh-rt_v6-rev0/mingw64/bin:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/110/Tools/Binn/:/mnt/c/Program Files (x86)/Microsoft SQL Server/120/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/120/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/120/DTS/Binn/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/usbipd-win/:/mnt/c/Program Files/usbipd-win:/mnt/c/MY_ALL_DADA/Code/python3.12.9/Scripts/:/mnt/c/MY_ALL_DADA/Code/python3.12.9/:/mnt/c/Users/SYQ/AppData/Local/Microsoft/WindowsApps:/mnt/c/MY_ALL_DADA/Code/Microsoft VS Code/Microsoft VS Code/bin:/mnt/c/Users/SYQ/anaconda3:/mnt/c/Users/SYQ/anaconda3/Scripts:/mnt/c/Users/SYQ/anaconda3/Library/bin:/mnt/c/MY_ALL_DADA/SomeApp/Trae CN/resources/app/bin/lib:/snap/bin', 'PLATFORM': 'linux', 'DISTRO_QUALITY': 'stable', 'XDG_RUNTIME_DIR': '/run/user/1000', 'SERVER_SCRIPT': '/home/syq/.trae-cn-server/bin/stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f-debian10/index_trae.js', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'SERVER_PIDFILE': '/home/syq/.trae-cn-server/.stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f.pid', 'SERVER_LOGS_DIR': '/home/syq/.trae-cn-server/logs', 'TRAE_BRAND_NAME': 'Trae CN', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'DOWNLOAD_RETRY_COUNT': '0', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-4590e98c18.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'SERVER_HOST': '127.0.0.1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SERVER_LOGFILE': '/home/syq/.trae-cn-server/.stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f.log', 'TMP_DIR': '/run/user/1000', 'SERVER_TOKENFILE': '/home/syq/.trae-cn-server/.stable-09a1e8c65bb697be0fb452a0891257f2b2f58c5f.token', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'SERVER_EXTENSIONS_DIR': '/home/syq/.trae-cn-server/extensions', 'PWD': '/home/syq/Desktop/RM/build/my_cpp_node', 'SERVER_APP_VERSION': '1.107.1', 'TERM_PRODUCT': 'Trae', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'SERVER_ARCH': 'x86_64', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'SERVER_APP_QUALITY': 'stable', 'SERVER_DATA_DIR': '/home/syq/.trae-cn-server', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'WSLENV': ''}), 'shell': False}
+[0.099699] (-) TimerEvent: {}
+[0.200268] (-) TimerEvent: {}
+[0.301078] (-) TimerEvent: {}
+[0.352217] (my_cpp_node) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.401276] (-) TimerEvent: {}
+[0.501979] (-) TimerEvent: {}
+[0.602734] (-) TimerEvent: {}
+[0.703224] (-) TimerEvent: {}
+[0.806463] (-) TimerEvent: {}
+[0.907012] (-) TimerEvent: {}
+[1.007555] (-) TimerEvent: {}
+[1.108013] (-) TimerEvent: {}
+[1.208520] (-) TimerEvent: {}
+[1.309158] (-) TimerEvent: {}
+[1.379252] (my_cpp_node) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.409530] (-) TimerEvent: {}
+[1.510338] (-) TimerEvent: {}
+[1.610779] (-) TimerEvent: {}
+[1.711295] (-) TimerEvent: {}
+[1.811807] (-) TimerEvent: {}
+[1.912452] (-) TimerEvent: {}
+[2.013177] (-) TimerEvent: {}
+[2.113861] (-) TimerEvent: {}
+[2.214729] (-) TimerEvent: {}
+[2.294171] (my_cpp_node) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.314975] (-) TimerEvent: {}
+[2.415597] (-) TimerEvent: {}
+[2.516044] (-) TimerEvent: {}
+[2.616491] (-) TimerEvent: {}
+[2.716959] (my_cpp_node) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.717218] (-) TimerEvent: {}
+[2.738937] (my_cpp_node) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.739540] (my_cpp_node) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.740557] (my_cpp_node) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.817378] (-) TimerEvent: {}
+[2.863201] (my_cpp_node) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.917533] (-) TimerEvent: {}
+[3.018018] (-) TimerEvent: {}
+[3.118403] (-) TimerEvent: {}
+[3.218839] (-) TimerEvent: {}
+[3.238502] (my_cpp_node) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.257432] (my_cpp_node) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.257918] (my_cpp_node) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.258718] (my_cpp_node) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.272439] (my_cpp_node) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[3.319027] (-) TimerEvent: {}
+[3.419419] (-) TimerEvent: {}
+[3.511063] (my_cpp_node) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[3.519603] (-) TimerEvent: {}
+[3.620059] (-) TimerEvent: {}
+[3.702926] (my_cpp_node) StdoutLine: {'line': b'-- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[3.720221] (-) TimerEvent: {}
+[3.820661] (-) TimerEvent: {}
+[3.921025] (-) TimerEvent: {}
+[3.950593] (my_cpp_node) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[3.976932] (my_cpp_node) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[4.015600] (my_cpp_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.021143] (-) TimerEvent: {}
+[4.048591] (my_cpp_node) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.121319] (-) TimerEvent: {}
+[4.204307] (my_cpp_node) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[4.209134] (my_cpp_node) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[4.221477] (-) TimerEvent: {}
+[4.321874] (-) TimerEvent: {}
+[4.344432] (my_cpp_node) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[4.422013] (-) TimerEvent: {}
+[4.522552] (-) TimerEvent: {}
+[4.611018] (my_cpp_node) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[4.622743] (-) TimerEvent: {}
+[4.723201] (-) TimerEvent: {}
+[4.763677] (my_cpp_node) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.823378] (-) TimerEvent: {}
+[4.923915] (-) TimerEvent: {}
+[5.024349] (-) TimerEvent: {}
+[5.096652] (my_cpp_node) StdoutLine: {'line': b'-- Found std_msgs: 5.3.8 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[5.124503] (-) TimerEvent: {}
+[5.126257] (my_cpp_node) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[5.226530] (-) TimerEvent: {}
+[5.315996] (my_cpp_node) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.318799] (my_cpp_node) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.323619] (my_cpp_node) StdoutLine: {'line': b'-- Configuring done (5.2s)\n'}
+[5.326676] (-) TimerEvent: {}
+[5.327513] (my_cpp_node) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:25 (add_executable):\n'}
+[5.327858] (my_cpp_node) StderrLine: {'line': b'  Cannot find source file:\n'}
+[5.327983] (my_cpp_node) StderrLine: {'line': b'\n'}
+[5.328092] (my_cpp_node) StderrLine: {'line': b'    src/my_node.cpp\n'}
+[5.328195] (my_cpp_node) StderrLine: {'line': b'\n'}
+[5.328363] (my_cpp_node) StderrLine: {'line': b'  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm\n'}
+[5.328476] (my_cpp_node) StderrLine: {'line': b'  .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90\n'}
+[5.328578] (my_cpp_node) StderrLine: {'line': b'  .f95 .f03 .hip .ispc\n'}
+[5.328717] (my_cpp_node) StderrLine: {'line': b'\n'}
+[5.328822] (my_cpp_node) StderrLine: {'line': b'\x1b[0m\n'}
+[5.331430] (my_cpp_node) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:25 (add_executable):\n'}
+[5.331893] (my_cpp_node) StderrLine: {'line': b'  No SOURCES given to target: my_node\n'}
+[5.332142] (my_cpp_node) StderrLine: {'line': b'\n'}
+[5.332385] (my_cpp_node) StderrLine: {'line': b'\x1b[0m\n'}
+[5.332606] (my_cpp_node) StderrLine: {'line': b'\x1b[0mCMake Generate step failed.  Build files cannot be regenerated correctly.\x1b[0m\n'}
+[5.349323] (my_cpp_node) CommandEnded: {'returncode': 1}
+[5.379919] (my_cpp_node) JobEnded: {'identifier': 'my_cpp_node', 'rc': 1}
+[5.382405] (-) EventReactorShutdown: {}
